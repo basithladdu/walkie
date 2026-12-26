@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" font-family="'Segoe Print','Comic Sans MS',cursive" fill="#22262e">
+<defs>
+<filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="6"/></filter>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1 9 5 1 9" fill="none" stroke="#1d5fd1" stroke-width="2"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1 9 5 1 9" fill="none" stroke="#c8500a" stroke-width="2"/></marker>
+</defs>
+<rect width="1200" height="720" fill="#fdfdfb"/>
+<rect x="8" y="8" width="1184" height="704" rx="14" fill="none" stroke="#b9bec7" stroke-width="8"/>
+<g filter="url(#w)" fill="none" stroke="#22262e" stroke-width="3.5" stroke-linecap="round">
+<rect x="70" y="200" width="130" height="240" rx="20"/><path d="M118 218h34"/>
+<ellipse cx="430" cy="320" rx="108" ry="82"/>
+<rect x="640" y="130" width="510" height="385" rx="16"/><path d="M622 535h546"/>
+<rect x="665" y="245" width="130" height="150" rx="8"/><rect x="995" y="245" width="130" height="150" rx="8"/>
+<rect x="745" y="425" width="300" height="66" rx="8"/><rect x="925" y="437" width="106" height="42" rx="6" stroke="#b3261e"/>
+<g stroke="#1d5fd1" stroke-width="5"><path d="M208 285H322" marker-end="url(#b)"/><path d="M540 285H657" marker-end="url(#b)"/><path d="M803 285H987" marker-end="url(#b)"/><path d="M60 600H120"/></g>
+<g stroke="#c8500a" stroke-width="5"><path d="M322 355H208" marker-end="url(#o)"/><path d="M657 355H540" marker-end="url(#o)"/><path d="M987 355H803" marker-end="url(#o)"/><path d="M60 645H120"/></g>
+</g>
+<text x="50" y="82" font-size="34" font-weight="700">Talk to Claude on your PC while you walk</text>
+<g text-anchor="middle" font-size="21">
+<text x="135" y="315">iPhone</text><text x="135" y="345" font-size="17">Meet app</text><text x="135" y="478">you, outside</text>
+<text x="430" y="315">Google Meet</text><text x="430" y="345" font-size="17">free call</text>
+<text x="895" y="180">Laptop, in a closed room</text>
+<text x="730" y="315">Meet</text><text x="730" y="345" font-size="17">window</text>
+<text x="1060" y="315">Claude</text><text x="1060" y="345" font-size="17">voice call</text>
+<text x="895" y="262" font-size="16">speaker to mic</text><text x="895" y="392" font-size="16">speaker to mic</text>
+<text x="835" y="466">Walkie</text><text x="978" y="465" font-size="18" fill="#b3261e">Cut off</text>
+</g>
+<g font-size="20"><text x="135" y="607" fill="#1d5fd1">your voice</text><text x="135" y="652" fill="#c8500a">Claude's voice</text>
+<text x="420" y="590">1. Phone in another room, or it echoes</text><text x="420" y="630">2. Never let in anyone who asks to join</text><text x="420" y="670">3. Turn off Meet's notes and transcript</text></g>
+</svg>

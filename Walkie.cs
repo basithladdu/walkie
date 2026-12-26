@@ -121,7 +121,7 @@ class Walkie : Form {
         Controls.AddRange(new Control[] { sign, info, go });
         FormClosing += (s, e) => Cut();
         tick.Interval = 250; tick.Tick += (s, e) => Tick(); tick.Start();
-        if (phone != null) phone.Muted = true;   // shut until Basith opens it
+        if (phone != null) phone.Muted = true;   // shut until the line is opened
         Draw();
     }
     bool HasLink { get { return link.StartsWith("https://meet.google.com/"); } }
