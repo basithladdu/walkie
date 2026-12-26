@@ -1,0 +1,8 @@
+# Copy to walkie.local.txt (never committed) and fill in.
+# link   = the private call link
+# phone  = recording side of the cable that carries the phone's voice into Claude
+# claude = playing side of the cable that carries Claude's voice to the call
+# Leave phone and claude empty for the trial: laptop speaker and mic carry the sound.
+link=
+phone=
+claude=
